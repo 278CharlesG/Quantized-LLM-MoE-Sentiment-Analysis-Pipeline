@@ -74,14 +74,6 @@ Auditing top-2 expert gating weights revealed meaningful unsupervised domain clu
 - **Expert 1:** Heavily weighted toward **India equities (`0.822`)** and **US stocks (`0.627`)**.
 - **Expert 3:** Specialized toward **crypto tweets (`0.438`)**.
 
----
-
-## Other Contributions to the Team Project
-- Edited and formatted the group interim report.
-- Generated cross-model comparison figures used in the final report.
-- Designed the presentation slide deck and led two team rehearsals.
-
----
 
 ## Note on Reproduction & Artifacts
 - Feature extraction, MoE training, leakage checks, and routing audits were executed in `M6_qwen3_moe.ipynb` (cached `.npz` OOF/test probabilities enable fast downstream blending without re-running `Qwen3-8B`).

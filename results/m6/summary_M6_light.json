@@ -1,0 +1,35 @@
+{
+  "backend": "qwen3-0.6b",
+  "text_version": "light",
+  "demo": true,
+  "model_id": "Qwen/Qwen3-0.6B",
+  "best_layer": 19,
+  "best_params": {
+    "hidden": 128
+  },
+  "cv_macro_f1_mean": 0.5859,
+  "cv_macro_f1_std": 0.0156,
+  "test_macro_f1": 0.5433,
+  "test_acc": 0.5495,
+  "v1_test_macro_f1": 0.5394,
+  "mlp_test_macro_f1": 0.5597,
+  "expert_collapse": {
+    "n_experts": 4,
+    "top_k": 2,
+    "selected_share": [
+      0.22021660649819494,
+      0.2891095066185319,
+      0.22202166064981949,
+      0.2686522262334537
+    ],
+    "mean_gate_prob": [
+      0.2601988911628723,
+      0.1467457264661789,
+      0.17224688827991486,
+      0.42080751061439514
+    ],
+    "collapsed": false,
+    "collapse_ratio": 0.2891095066185319
+  },
+  "created": "2026-11-20 17:06:43"
+}

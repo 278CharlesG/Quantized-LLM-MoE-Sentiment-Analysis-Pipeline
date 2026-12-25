@@ -1,0 +1,5 @@
+params,cv_macro_f1_mean,cv_macro_f1_std,dropout,hidden,aux_coef,best
+"{""hidden"": 128}",0.5859,0.0156,,128.0,,True
+{},0.5813,0.0112,,,,False
+"{""dropout"": 0.5}",0.5622,0.0187,0.5,,,False
+"{""aux_coef"": 0.05}",0.5607,0.021,,,0.05,False

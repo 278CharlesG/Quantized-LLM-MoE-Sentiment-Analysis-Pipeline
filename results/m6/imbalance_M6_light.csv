@@ -1,0 +1,4 @@
+imbalance,cv_macro_f1_mean,cv_macro_f1_std,test_macro_f1
+class_weight,0.5859,0.0156,0.5433
+none,0.5788,0.0158,0.5807
+smote,0.5939,0.0275,0.5289

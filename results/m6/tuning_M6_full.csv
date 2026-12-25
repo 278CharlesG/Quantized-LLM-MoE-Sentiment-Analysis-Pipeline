@@ -1,0 +1,2 @@
+params,hidden,cv_macro_f1_mean,cv_macro_f1_std,best
+"{""hidden"": 128}",128,0.5739,0.0203,True

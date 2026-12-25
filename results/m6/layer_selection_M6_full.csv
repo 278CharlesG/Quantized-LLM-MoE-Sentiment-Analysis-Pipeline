@@ -1,0 +1,2 @@
+layer,cv_macro_f1_mean,cv_macro_f1_std,fold_0,fold_1,fold_2,fold_3,fold_4,best
+19,0.6092,0.0075,0.6009,0.6054,0.6141,0.6212,0.6041,True

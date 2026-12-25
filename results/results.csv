@@ -1,0 +1,12 @@
+timestamp,member,model,embedding,classifier,text_version,stage,cv_macro_f1_mean,cv_macro_f1_std,test_acc,test_macro_f1,f1_pos,f1_neu,f1_neg,notes
+2026-11-05 18:06,D,Baseline,TF-IDF (word 1-2),LogReg,full,v1,0.5704,0.0164,0.5766,0.5522,0.6227,0.639,0.3947,"default C=1, clean_full"
+2026-11-05 18:06,D,Baseline,TF-IDF (word 1-2),LogReg,light,v1-light,0.5211,0.0172,0.5976,0.57,0.6714,0.6637,0.375,"default C=1, clean_light (ablation)"
+2026-11-05 18:09,D,Baseline,TF-IDF (word),LogReg,full,tuned,0.6295,0.016,0.6216,0.6162,0.648,0.6667,0.534,"grid search: {'lr__C': 10, 'lr__class_weight': 'balanced', 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}"
+2026-11-20 17:05,F,M6,Qwen3-0.6B layer 19 mean-pool (CPU demo),"MoE (4 experts, top-2)",light,v1,0.5813,0.0112,0.5465,0.5394,0.5794,0.6071,0.4316,"[DEMO-BACKBONE] default MoE (4 experts, top-2), layer=19"
+2026-11-20 17:06,F,M6,Qwen3-0.6B layer 19 mean-pool (CPU demo),"MoE (4 experts, top-2)",light,tuned,0.5859,0.0156,0.5495,0.5433,0.5617,0.6271,0.441,"[DEMO-BACKBONE] n_experts=4, top_k=2, hidden=128, dropout=0.3, aux_coef=0.01, layer=19"
+2026-11-20 17:06,F,M6,Qwen3-0.6B layer 19 mean-pool (CPU demo),"MoE (4 experts, top-2)",light,tuned,0.5859,0.0156,0.5495,0.5433,0.5617,0.6271,0.441,"[DEMO-BACKBONE] imbalance=class_weight; n_experts=4, top_k=2, hidden=128, dropout=0.3, aux_coef=0.01, layer=19"
+2026-11-20 17:06,F,M6,Qwen3-0.6B layer 19 mean-pool (CPU demo),"MoE (4 experts, top-2)",light,tuned,0.5788,0.0158,0.5856,0.5807,0.5882,0.6667,0.4873,"[DEMO-BACKBONE] imbalance=none; n_experts=4, top_k=2, hidden=128, dropout=0.3, aux_coef=0.01, layer=19"
+2026-11-20 17:06,F,M6,Qwen3-0.6B layer 19 mean-pool (CPU demo),"MoE (4 experts, top-2)",light,tuned,0.5939,0.0275,0.5315,0.5289,0.5455,0.6119,0.4293,"[DEMO-BACKBONE] imbalance=smote; n_experts=4, top_k=2, hidden=128, dropout=0.3, aux_coef=0.01, layer=19"
+2026-11-20 17:06,F,M6-MLP,Qwen3-0.6B layer 19 mean-pool (CPU demo),MLP (control),light,tuned,0.5862,0.0107,0.5616,0.5597,0.5844,0.6019,0.4928,"[DEMO-BACKBONE] plain MLP control (no gating), layer=19"
+2026-11-20 17:07,F,M6,Qwen3-0.6B layer 19 mean-pool (CPU demo),"MoE (4 experts, top-2)",full,v1,0.6092,0.0075,0.5826,0.5762,0.5806,0.6667,0.4813,"[DEMO-BACKBONE] default MoE (4 experts, top-2), layer=19"
+2026-11-20 17:07,F,M6,Qwen3-0.6B layer 19 mean-pool (CPU demo),"MoE (4 experts, top-2)",full,tuned,0.5739,0.0203,0.5946,0.5929,0.6054,0.6408,0.5327,"[DEMO-BACKBONE] n_experts=4, top_k=2, hidden=128, dropout=0.3, aux_coef=0.01, layer=19"

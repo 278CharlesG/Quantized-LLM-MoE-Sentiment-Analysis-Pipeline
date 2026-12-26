@@ -75,5 +75,9 @@ Auditing top-2 expert gating weights revealed meaningful unsupervised domain clu
 - **Expert 3:** Specialized toward **crypto tweets (`0.438`)**.
 
 
+Qwen3-8B download link:
+https://huggingface.co/Qwen/Qwen3-8B
+
+
 ## Note on Reproduction & Artifacts
 - Feature extraction, MoE training, leakage checks, and routing audits were executed in `M6_qwen3_moe.ipynb` (cached `.npz` OOF/test probabilities enable fast downstream blending without re-running `Qwen3-8B`).
